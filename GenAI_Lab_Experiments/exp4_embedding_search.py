@@ -6,7 +6,7 @@ import os
 API_KEY = "YOUR_GEMINI_API_KEY"
 genai.configure(api_key=API_KEY)
 
-MODEL_NAME = "models/embedding-001"
+MODEL_NAME = "models/gemini-embedding-001"
 
 def cosine_similarity(v1, v2):
     """Compute cosine similarity between two vectors."""

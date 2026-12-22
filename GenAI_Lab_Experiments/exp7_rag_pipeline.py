@@ -9,8 +9,8 @@ import google.generativeai as genai
 API_KEY = "YOUR_GEMINI_API_KEY"
 genai.configure(api_key=API_KEY)
 
-GEN_MODEL = "gemini-1.5-flash"
-EMBED_MODEL = "models/embedding-001"
+GEN_MODEL = "gemini-flash-latest"
+EMBED_MODEL = "models/gemini-embedding-001"
 
 # --- HELPER FUNCTIONS ---
 def cosine_similarity(v1, v2):

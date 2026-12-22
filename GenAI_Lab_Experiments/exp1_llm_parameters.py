@@ -15,7 +15,7 @@ def run_experiment_1():
     print("EXPERIMENT 1: LLM PARAMETERS (TEMPERATURE COMPARISON)")
     print("="*60)
 
-    model_name = "gemini-1.5-flash"
+    model_name = "gemini-flash-latest"
     query = "Write a one-sentence creative story about a robot discoverning a flower."
     
     temperatures = [0.0, 0.7, 1.2]

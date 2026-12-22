@@ -42,13 +42,13 @@ def run_experiment_13():
     # We will use the 'tuning' module from google-generativeai.
     try:
         print("\nStarting tuning job (This may take several minutes)...")
-        # In a real scenario, we use models/gemini-1.5-flash-001 (or similar)
+        # In a real scenario, we use models/gemini-flash-latest (or similar)
         # For demonstration, we'll use create_tuned_model if available
         # Note: API_KEY must have tuning permissions.
         
         # This is a representative call based on current SDK:
         # operation = genai.create_tuned_model(
-        #     source_model="models/gemini-1.5-flash-001",
+        #     source_model="models/gemini-flash-latest",
         #     training_data=dataset_content,
         #     id="medical-summarizer-model-1",
         #     epoch_count=5,

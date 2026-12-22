@@ -6,7 +6,7 @@ import os
 API_KEY = "YOUR_GEMINI_API_KEY"
 genai.configure(api_key=API_KEY)
 
-MODEL_NAME = "gemini-1.5-flash"
+MODEL_NAME = "gemini-flash-latest"
 
 def evaluate_rag_triad(question, context, answer):
     """Evaluate a RAG response based on the RAG Triad metrics."""
